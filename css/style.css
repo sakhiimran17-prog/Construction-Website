@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+body{
+    font-family: 'Poppins', sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    height: 100vh;
+    position: relative;
+   background-image: url("../images/background.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+  width: 100%;
+max-width: 1280px;
+   height: 120px;
+   margin: auto;
+  background-color: rgba(20, 20, 20, 0.85);
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+
+.icon{
+    
+    float: left;
+    width: 320px;
+    height: 70px;
+}
+
+.logo{
+    color: rgb(246, 138, 7);
+    font-size:28px;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+    white-space: nowrap;
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin-left: 80px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+ul li a:hover{
+    color:darkorange;
+}
+
+.search{
+    width: 300px;
+    float: left;
+    height: 270px;
+    margin-left: 40px;
+}
+
+.srch{
+    font-family: 'Times New Roman';
+    width: 150px;
+    background: transparent;
+    border: 1px solid darkorange;
+margin-top:13px;
+color: white;
+border-right: none;
+font-size: 16px;
+float: left;
+padding: 10px;
+border-bottom-left-radius: 5px;
+border-top-left-radius: 5px;
+}
+
+.btn{
+    width: 100px;
+    height: 40px;
+    background: darkorange;
+    border: 2px solid darkorange;
+    margin-top: 13px;
+    color: white;
+    font-size: 16px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:focus{
+    outline: none;
+}
+
+.btn:hover{
+    background: #e07800;
+}
+
+.srch:focus{
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 136, 0, 0.6);
+}
+
+.content{
+    width: 90%;
+    max-width: 850px;
+    padding: 45px 40px;
+    color: white;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    background-color: darkorange;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.content h1{
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+
+.par{
+    color: rgb(4, 4, 4);
+    font-size: 18px;
+font-weight: 400;
+line-height: 1.7;
+}
+
+.content span{
+    color:darkgreen;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 60px 40px;
+}
+
+.product {
+    width: 300px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+flex-direction: column;
+overflow: hidden;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+transition: transform 0.4s ease;
+}
+.page-header {
+    background-color: #141414;
+}
+
+.products {
+    background-color:#f2f2f2;
+}
+
+body {
+    background-color: rgb(236, 232, 227);
+}
+
+
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    color: darkorange;
+}
+
+.quote-btn{
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 34px;
+    background-color: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.quote-btn:hover{
+    background-color: white;
+    color: darkorange;
+}
+
+.page-title {
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../images/background.webp") center/cover no-repeat;
+}
+
+.page-title h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.page-title h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: darkorange;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+.page-title p {
+    font-size: 17px;
+    color: #dddddd;
+}
+
+.product h3 {
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.product p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 18px;
+}
+
+.product:hover img {
+    transform: scale(1.06);
+}
+
+.product-btn {
+    display: block;
+    margin-top: auto;
+    text-align: center;
+    padding: 12px;
+    background-color: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.product-btn:hover {
+    background-color: darkorange;
+}
+
+ul li a.active {
+    color: darkorange;
+}
+
+.footer {
+    background-color: #141414;
+    color: #bbbbbb;
+    text-align: center;
+    padding: 25px;
+}
+
+.contactwrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 30px 30px;
+}
+
+.contactinfo {
+    flex: 1 1 300px;
+    box-sizing: border-box;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-info dt {
+    color: darkorange;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.contact-info dd {
+    margin-bottom: 18px;
+}
+
+.contact-form {
+    flex: 2 1 400px;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1.5px solid #cccccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: darkorange;
+    box-shadow: 0 0 6px rgba(255, 136, 0, 0.4);
+}
+
+.contact-form textarea {
+    height: 140px;
+    resize: vertical;
+}
+
+.send-btn {
+    padding: 13px 34px;
+    background-color: darkorange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background-color: #e07800;
+}
+
+.contact-map {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px 60px;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.about-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 70px 30px 40px;
+}
+
+.about-img {
+    flex: 1 1 350px;
+    width: 100%;
+    max-width: 500px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+    flex: 1 1 350px;
+}
+
+.about-text h2 {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.about-text h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: darkorange;
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    color: #444444;
+    margin-bottom: 14px;
+}
+
+.about-values {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 30px 70px;
+}
+
+.value-box {
+    flex: 1 1 280px;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 4px solid darkorange;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.value-box h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.value-box p {
+    color: #555555;
+    line-height: 1.7;
+}
+
+.about-cta {
+    background-color: darkorange;
+    text-align: center;
+    padding: 60px 20px;
+    color: #1a1a1a;
+}
+
+.about-cta h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.about-cta p {
+    margin-bottom: 25px;
+}
+
+.about-btn {
+    display: inline-block;
+    padding: 13px 34px;
+    background-color: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: white;
+    color: darkorange;
+}
